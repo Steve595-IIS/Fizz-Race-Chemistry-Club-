@@ -1,0 +1,6 @@
+{
+  "name": "Fizz Race Chemistry Club",
+  "description": "Intro presentation for Fizz Race Chemistry Club.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
